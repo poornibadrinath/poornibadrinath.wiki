@@ -156,7 +156,7 @@ Method 2:
 
 ## Share your map with us! 
 
-Make your own custom map using [Cartogram](www.mapbox.com/cartogram) and [Studio](www.mapbox.com/studio) and share it with us using hashtag #SotMASia18! 
+Make your own custom map using [Cartogram](www.mapbox.com/cartogram) and [Studio](www.mapbox.com/studio) and share it with us using hashtag #SotMAsia18/#sotmasia18
 
 ## More tutorials and help
 - Check out the [Mapbox Studio Manual](https://www.mapbox.com/help/studio-manual/) for more guides
