@@ -143,8 +143,8 @@ Method 1: [JS Fiddle](https://jsfiddle.net/)
  - Change the access token and the style url to reflect your customised style and run it again and Viola! You can see how your map looks! 
 
 Method 2: 
-- Follow the git tutorial to host the webpage: https://pages.github.com/
-- Once you have your web page ready, head to the Mapbox Gl Examples page: https://www.mapbox.com/mapbox-gl-js/example/mapbox-gl-directions/. 
+- Follow the [git tutorial](https://pages.github.com/) to host the webpage.
+- Once you have your web page ready, head to the [Mapbox Gl Examples](https://www.mapbox.com/mapbox-gl-js/example/mapbox-gl-directions/)
 - Copy the example code for display driving directions and update your index.html page with the code. 
 - Replace the access token and the style url of the default map to the ones of your studio style and commit the changes. 
 - Within minutes your changes are live online! 
